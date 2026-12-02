@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "uzbench"
+version = "0.1.0"
+description = "O'zbekcha nutqni tanish (STT) modellarini bir xil sharoitda solishtirish"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "uzbek-voice" }]
+keywords = ["uzbek", "speech-recognition", "asr", "benchmark", "wer"]
+dependencies = ["uznorm @ git+https://github.com/uzbek-voice/uznorm.git@main"]
+
+[project.optional-dependencies]
+# GigaAM-Multilingual-v2 model kartochkasidagi ro'yxat
+gigaam = [
+    "torch",
+    "transformers<5",
+    "numpy",
+    "onnx",
+    "onnxruntime",
+    "hydra-core",
+    "omegaconf",
+    "sentencepiece",
+    "tqdm",
+]
+omnilingual = ["omnilingual-asr"]
+hf = ["torch", "transformers"]
+nemo = ["nemo_toolkit[asr]"]
+http = ["requests>=2.28"]
+dev = ["pytest>=7", "ruff>=0.5", "requests>=2.28"]
+
+[project.scripts]
+uzbench = "uzbench.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/uzbek-voice/uzbench"
+Issues = "https://github.com/uzbek-voice/uzbench/issues"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uzbench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]

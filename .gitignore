@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Audio va test to'plamlari git'da saqlanmaydi (Hugging Face'da turadi)
+data/
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.opus
+
+# Natijalar: faqat <nom>.json (umumiy natija) commit qilinadi
+results/*.hyp.jsonl
+results/*.details.jsonl

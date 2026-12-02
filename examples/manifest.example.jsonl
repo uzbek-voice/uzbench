@@ -1,0 +1,4 @@
+{"id": "read-0001", "audio": "audio/read-0001.wav", "text": "Toshkent Oʻzbekistonning poytaxti hisoblanadi.", "domain": "read", "duration": 3.1}
+{"id": "spont-0001", "audio": "audio/spont-0001.wav", "text": "ee bugun ishga kechroq bordim, yoʻl juda tirband edi", "domain": "spontaneous", "duration": 4.6}
+{"id": "phone-0001", "audio": "audio/phone-0001.wav", "text": "assalomu alaykum, buyurtmam qachon yetib keladi?", "domain": "phone", "duration": 3.4}
+{"id": "num-0001", "audio": "audio/num-0001.wav", "text": "Toʻlov 2026-yil 25-dekabrgacha, summasi 150 000 soʻm.", "domain": "numbers", "duration": 5.0}
