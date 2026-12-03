@@ -25,6 +25,9 @@ gigaam = [
     "omegaconf",
     "sentencepiece",
     "tqdm",
+    # kartochkada yo'q, lekin modeling_gigaam.py import qiladi
+    "soundfile",
+    "torchaudio",
 ]
 omnilingual = ["omnilingual-asr"]
 hf = ["torch", "transformers"]
